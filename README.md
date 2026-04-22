@@ -1,3 +1,10 @@
+## Goal
+Goal of this project is to detect only few objects from webcam of laptop. 
+The detected objects are then classified into one of the 80 classes of objects. The detected objects are then tracked 
+in the video and give the bounding box with attribute showing detected class name. 
+
+Selected classes to detect for this project is person, cup, apple, chair, laptop, cell phone, book.
+
 ## Model Background 
 YOLOv26 is use which classifies the objects in the image and gives the bounding box coordinates of the detected objects. 
 The model is trained on the COCO dataset which contains 80 classes of objects. The model is used to detect the landmarks
@@ -41,13 +48,6 @@ Classifies 80 Objects as shown below
 | 25 | umbrella | 53 | pizza | | |
 | 26 | handbag | 54 | donut | | |
 | 27 | tie | 55 | cake | | |
-
-## Goal
-Goal of this project is to detect only few objects from webcam of laptop. 
-The detected objects are then classified into one of the 80 classes of objects. The detected objects are then tracked 
-in the video and give the bounding box with attribute showing detected class name. 
-
-Selected classes to detect for this project is person, cup, apple, chair, laptop, cell phone, book.
 
 ## Installation
 
