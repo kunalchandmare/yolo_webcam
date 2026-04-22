@@ -7,11 +7,8 @@ Selected classes to detect for this project is person, cup, apple, chair, laptop
 
 ## Model Background 
 YOLOv26 is use which classifies the objects in the image and gives the bounding box coordinates of the detected objects. 
-The model is trained on the COCO dataset which contains 80 classes of objects. The model is used to detect the landmarks
-in the image and give the bounding box coordinates of the detected landmarks. The model is also used to classify the detected landmarks into one of the 80 classes of objects. The model is used to track the detected landmarks in the video and give the bounding box coordinates of the tracked landmarks. The model is also used to classify the tracked landmarks into one of the 80 classes of objects. The model is used to detect the landmarks in the image and give the bounding box coordinates of the detected landmarks. The model is also used to classify the detected landmarks into one of the 80 classes of objects. The model is used to track the detected landmarks in the video and give the bounding box coordinates of the tracked landmarks. 
-The model is also used to classify the tracked landmarks into one of the    
-
-Architecture is as shown below 
+The model is trained on the COCO dataset which contains 80 classes of objects. The model is used to track the detected object in the video and give the bounding box coordinates of the tracked object.   
+Architecture of the model is as shown below 
 <p align="left">
   <img src="./images/architecture.png" width="50%" height="50%" />
 </p>
@@ -49,6 +46,10 @@ Classifies 80 Objects as shown below
 | 26 | handbag | 54 | donut | | |
 | 27 | tie | 55 | cake | | |
 
+## References
+
+- [YOLOv26 Official Documentation](https://docs.ultralytics.com/models/yolo26/#overview) — Ultralytics
+
 ## Installation
 
 Follow the steps below to set up the environment using the provided `environment.yml` file.
@@ -58,7 +59,7 @@ Follow the steps below to set up the environment using the provided `environment
 - Python **3.12** or higher
 1. Clone the repository:
     ```bash
-    git clone <your-repo-url>
+    git clone <repo-url>
     cd yolo_webcam
     ```
 
