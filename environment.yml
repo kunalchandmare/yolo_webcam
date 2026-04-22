@@ -1,0 +1,13 @@
+name: yolo-streamlit-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - streamlit==1.56.0
+      - ultralytics==8.4.41
+      - opencv-python-headless==4.13.0.92
+      - pillow==12.2.0
+      - numpy==2.4.4
